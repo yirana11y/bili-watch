@@ -1,0 +1,18 @@
+# 秘密：B站登入憑證，絕不進版控
+sessdata.txt
+tmp/
+*.log
+__pycache__/
+# added for the backup: never commit logins or keys
+.env
+.env.*
+!.env.example
+*.session
+tdata/
+*.pem
+*.key
+node_modules/
+__pycache__/
+*.db
+*.sqlite*
+*.log
